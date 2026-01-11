@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Product Disclosures</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+
+    <header class="app-header">
+      <h1>Product Disclosures</h1>
+      <p class="subtitle">Producer-declared sustainability and compliance information</p>
+    </header>
+
+    <main class="container">
+      <section class="controls">
+
+        <input
+          type="text"
+          id="searchInput"
+          class="search-input control-item"
+          placeholder="Search products by name, producer, or category..."
+          aria-label="Search products"
+        />
+        
+
+        <select id="categoryFilter" class="control-item" aria-label="Filter by category">
+          <option value="">All Categories</option>
+        </select>
+
+        <select id="statusFilter" class="control-item" aria-label="Filter by status">
+          <option value="">All Statuses</option>
+          <option value="Draft">Draft</option>
+          <option value="Submitted">Submitted</option>
+          <option value="Published">Published</option>
+        </select>
+
+        <select id="sortBy" class="control-item" aria-label="Sort products">
+          <option value="date-desc">Recently Updated</option>
+          <option value="date-asc">Oldest First</option>
+          <option value="name-asc">Name (A-Z)</option>
+          <option value="name-desc">Name (Z-A)</option>
+        </select>
+      </section>
+
+      <div class="active-filters" id="activeFilters" style="display: none;"></div>
+
+        <section id="productList" class="product-grid" aria-live="polite"></section>
+      </main>
+
+      <footer class="site-footer" aria-labelledby="footerHeading">
+        <div class="container footer-inner">
+          <div class="footer-grid">
+            <div class="footer-brand">
+              <h3>Hedamo</h3>
+              <p class="footer-text">Producer-declared sustainability and compliance information.</p>
+            </div>
+
+            <div class="footer-links">
+              <h4>Quick links</h4>
+              <ul>
+                <li><a href="#">Browse Products</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Help</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-legal">
+              <h4>Legal</h4>
+              <ul>
+                <li><a href="#">Terms</a></li>
+                <li><a href="#">Privacy</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-newsletter">
+              <h4>Newsletter</h4>
+              <form id="subscribeForm" class="newsletter-form" aria-label="Subscribe to newsletter">
+                <input id="subscribeEmail" type="email" placeholder="you@company.com" required />
+                <button id="subscribeBtn" type="submit">Subscribe</button>
+                <div id="subscribeMsg" class="subscribe-msg" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <small>© 2026 Hedamo. All rights reserved.</small>
+            <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+          </div>
+        </div>
+      </footer>
+
+      <script src="script.js"></script>
+  </body>
+</html>
